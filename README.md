@@ -20,3 +20,8 @@ Run `python3 -m http.server 8000 --bind 127.0.0.1` and open http://127.0.0.1:800
 ## Development
 
 Node.js 22 or later: `npm test` and `npm run check`. Export before refresh. Local source checks are heuristic, not malware certification. See [SECURITY.md](SECURITY.md), [CONTRIBUTING.md](CONTRIBUTING.md), [ROADMAP.md](ROADMAP.md) and [LICENSE](LICENSE) (MIT). No certification or affiliation claims.
+
+
+## Interface preview
+
+![Cropped preview of the locally tested application](docs/preview.webp)
